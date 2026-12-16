@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c5sua3a7phcjk"]
 
-[ext_resource type="Texture2D" uid="uid://b2imq2mi047mv" path="res://assets/untitled-pixel-art@4x(2).png" id="1_nj241"]
+[ext_resource type="Script" uid="uid://j3hywkp26d14" path="res://scripts/icicles.gd" id="1_kdpey"]
+[ext_resource type="Texture2D" uid="uid://bbxykf7f13crp" path="res://assets/icicle.png" id="2_nj241"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xduwj"]
 size = Vector2(64, 400)
@@ -9,27 +10,32 @@ size = Vector2(64, 400)
 size = Vector2(10, 200)
 
 [node name="Icicles" type="Node2D" unique_id=1251163709]
+script = ExtResource("1_kdpey")
 
-[node name="TopIcicle" type="StaticBody2D" parent="." unique_id=1756577528]
+[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1756577528]
 position = Vector2(0, 310)
 
-[node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=247440976]
-texture = ExtResource("1_nj241")
+[node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=247440976]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_nj241")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=1701053271]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=1701053271]
 shape = SubResource("RectangleShape2D_xduwj")
 
-[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1749416300]
+[node name="TopIcicle" type="StaticBody2D" parent="." unique_id=1749416300]
 position = Vector2(0, -310)
 
-[node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=891044714]
-texture = ExtResource("1_nj241")
+[node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=891044714]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_nj241")
 flip_v = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=207432880]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=207432880]
 shape = SubResource("RectangleShape2D_xduwj")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=232951417]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1710297391]
 shape = SubResource("RectangleShape2D_ie4g4")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]

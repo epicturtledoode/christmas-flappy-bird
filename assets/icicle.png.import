@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2imq2mi047mv"
-path="res://.godot/imported/untitled-pixel-art@4x(2).png-7412ac51c97296309fc5fdac04312e92.ctex"
+uid="uid://bbxykf7f13crp"
+path="res://.godot/imported/icicle.png-e67c62594f45431a1add796df7c2c1b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/untitled-pixel-art@4x(2).png"
-dest_files=["res://.godot/imported/untitled-pixel-art@4x(2).png-7412ac51c97296309fc5fdac04312e92.ctex"]
+source_file="res://assets/icicle.png"
+dest_files=["res://.godot/imported/icicle.png-e67c62594f45431a1add796df7c2c1b9.ctex"]
 
 [params]
 
