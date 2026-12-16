@@ -4,5 +4,7 @@
 
 [node name="Main" type="Node" unique_id=693501299]
 
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=10519750]
+
 [node name="Player" parent="." unique_id=2031949010 instance=ExtResource("1_o5qli")]
 motion_mode = 1
