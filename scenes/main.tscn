@@ -90,12 +90,12 @@ tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAAAAAAEAAQAAAAEAAAAAAAIAAgADAAE
 tile_set = SubResource("TileSet_qhqgy")
 
 [node name="Player" parent="." unique_id=2031949010 instance=ExtResource("1_o5qli")]
-motion_mode = 1
+position = Vector2(0, 320)
 
 [node name="Borders" type="StaticBody2D" parent="." unique_id=659690483]
 
 [node name="Ceiling" type="CollisionShape2D" parent="Borders" unique_id=388593739]
-position = Vector2(348, 32)
+position = Vector2(348, 0)
 shape = SubResource("RectangleShape2D_xduwj")
 
 [node name="Floor" type="CollisionShape2D" parent="Borders" unique_id=821015685]
