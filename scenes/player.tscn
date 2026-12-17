@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bnt3ldx8c2g8a" path="res://scripts/player.gd" id="1_3vyb7"]
 [ext_resource type="Texture2D" uid="uid://cshaf0515aveg" path="res://assets/004-Layer-1.png" id="2_g2els"]
+[ext_resource type="AudioStream" uid="uid://crej6iosfs8dy" path="res://assets/freesound_community-cartoon-jump-6462.mp3" id="3_qhqgy"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qhqgy"]
 radius = 23.0
@@ -22,3 +23,7 @@ shape = SubResource("CapsuleShape2D_qhqgy")
 offset = Vector2(300, 0)
 limit_top = 0
 limit_bottom = 640
+
+[node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=787726006]
+stream = ExtResource("3_qhqgy")
+volume_db = -10.0

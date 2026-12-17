@@ -6,12 +6,8 @@ const SPACING = 450.0
 const SPAWN_AHEAD = 1500.0
 const GAP_Y_MIN = 205.0
 const GAP_Y_MAX = 435.0
-#the lowest and highest the centre of the gap can be.
-#(the playable area is from y=64 to y=576, our gap is 220 tall,
-#and i left a 30px margin so the gap never touches the floor or ceiling)
 
 var next_icicle_x = 900.0
-#where the very first pair goes
 
 var icicle_list = []
 #all the icicles that currently exist, oldest first
@@ -22,7 +18,7 @@ var can_restart = false
 
 @onready var player = $Player
 @onready var borders = $Borders
-@onready var score_label = $UI/MarginContainer/HBoxContainer/ScoreLabel
+@onready var score_label = $UI/MarginContainer2/VBoxContainer/Panel/HBoxContainer/ScoreLabel
 @onready var message_label = $UI/MessageLabel
 
 func _ready() ->  void:
@@ -55,6 +51,7 @@ func spawn_icicles(x: float) -> void:
 	icicle_list.append(icicles)
 	
 func _on_scored() -> void:
+	$ScoreSound.play()
 	score +=1 
 	score_label.text = str(score)
 
