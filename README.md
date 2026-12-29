@@ -1,5 +1,5 @@
-# christmas-flappy-bird
-This is a Christmas themed Flappy bird game. I drew all the assets.
+# Christmas Flappy Bird
+This is a Christmas themed Flappy bird game made in Godot. I drew all the assets.
 
 ## How to play
 Keep your bird between the ice pillars to stay alive. Press space to jump. The link to the game is here: https://epicturtledude.itch.io/christmas-flappy
